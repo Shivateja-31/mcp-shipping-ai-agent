@@ -1,59 +1,64 @@
-MCP-Powered AI Shipping Agent
+# MCP-Powered AI Shipping Agent
 
-An AI agent built with Python, Model Context Protocol (MCP), FastMCP, and OpenRouter. The agent understands natural-language requests and dynamically selects tools to perform tasks.
+An AI agent built with **Python, Model Context Protocol (MCP), FastMCP, and OpenRouter**. The agent understands natural-language requests and dynamically selects tools to perform tasks.
 
-Features
+## Features
 
-- AI-powered natural language interaction
-- MCP tool discovery and execution
-- Shipping cost calculator
-- Customer loyalty status lookup
-- Delivery time estimator
-- OpenRouter LLM integration
+- **AI-powered natural language interaction**
+- **MCP tool discovery and execution**
+- **Shipping cost calculator**
+- **Customer loyalty status lookup**
+- **Delivery time estimator**
+- **OpenRouter LLM integration**
 
-Tech Stack
+## Tech Stack
 
-- Python
-- Model Context Protocol (MCP)
-- FastMCP
-- OpenRouter API
-- OpenAI-compatible SDK
+- **Python**
+- **Model Context Protocol (MCP)**
+- **FastMCP**
+- **OpenRouter API**
+- **OpenAI-compatible SDK**
 
-Tools
+## Tools
 
-Tool| Description
-"calculate_shipping"| Calculates shipping costs using package weight and distance
-"get_customer_status"| Retrieves customer loyalty status
-"calculate_delivery_days"| Estimates delivery duration
+| Tool | Description |
+|---|---|
+| `calculate_shipping` | Calculates shipping costs using package weight and distance |
+| `get_customer_status` | Retrieves customer loyalty status |
+| `calculate_delivery_days` | Estimates delivery duration |
 
-Architecture
+## Architecture
 
-User Prompt → LLM (OpenRouter) → MCP Client → MCP Server → Python Tools → Results → LLM → Final Response
+**User Prompt → LLM (OpenRouter) → MCP Client → MCP Server → Python Tools → Results → LLM → Final Response**
 
-Setup
+## Setup
 
-1. Clone the repository.
-2. Create a virtual environment.
-3. Install dependencies.
-4. Configure your ".env" file.
-5. Run the agent.
+1. **Clone the repository.**
+2. **Create a virtual environment.**
+3. **Install dependencies.**
+4. **Configure your `.env` file.**
+5. **Run the agent.**
 
-Environment Variables
+## Environment Variables
 
+```env
 OPENROUTER_API_KEY=your_api_key_here
+```
 
-Never commit your actual API key.
+**Never commit your actual API key.**
 
-Example
+## Example
 
-Input: Calculate shipping for a 15 kg package over 200 km and check customer CUST-01.
+**Input:**
 
-Output:
+Calculate shipping for a 15 kg package over 200 km and check customer CUST-01.
 
-- Shipping Cost: $32.50
-- Customer Loyalty: Gold
-- Estimated Delivery: 2 days
+**Output:**
 
-Project Status
+- **Shipping Cost:** $32.50
+- **Customer Loyalty:** Gold
+- **Estimated Delivery:** 2 days
 
-Working prototype demonstrating MCP-based AI tool orchestration.
+## Project Status
+
+**Working prototype** demonstrating MCP-based AI tool orchestration.
